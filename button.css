@@ -135,7 +135,7 @@ body {
 .title {
     font-family: Verdana;
     font-size: clamp(30px, 4vw, 54px);
-    color: rgba(223, 224, 123, 0.9);
+    color: rgba(240, 230, 140, 0.8);
     word-spacing: 1px;
     line-height: 1.1;
     letter-spacing: -2px;
@@ -147,7 +147,7 @@ body {
 
 .text {
     color: rgb(0, 0, 0);
-    background:  rgba(223, 224, 123, 0.5);
+    color: rgba(240, 230, 140, 0.8);
     font-size: clamp(13px, 1.2vw, 15px);
     font-family: Arial;
     text-align: justify;
